@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node"],
+    "jsx": "react-jsx",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+
+    "baseUrl": ".",
+    "paths": {
+      "@core/*": ["src/core/*"],
+      "@tax/*": ["src/tax/*"],
+      "@indexers/*": ["src/indexers/*"],
+      "@products/*": ["src/products/*"],
+      "@market/*": ["src/market/*"],
+      "@compare/*": ["src/compare/*"],
+      "@fgc/*": ["src/fgc/*"],
+      "@app/*": ["src/app/*"]
+    }
+  },
+  "include": ["src", "tests", "scripts", "vitest.config.ts", "vite.config.ts"]
+}

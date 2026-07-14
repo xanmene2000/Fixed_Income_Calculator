@@ -1,0 +1,16 @@
+node_modules/
+dist/
+coverage/
+
+# Arquivos temporários de investigação (probes, scripts de verificação)
+*.tmp.*
+*.log
+
+# Editores / SO
+.DS_Store
+.idea/
+.vscode/
+
+# NOTA: src/market/providers/snapshot.gerado.ts NÃO entra aqui.
+# É gerado pelo build, mas DEVE ser commitado: é o piso de dados do app quando o BCB
+# não responde. Sem ele versionado, um deploy sem rede não teria taxa nenhuma.

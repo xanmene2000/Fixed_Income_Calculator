@@ -1,0 +1,42 @@
+{
+  "name": "calculadora-rf",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Calculadora de renda fixa brasileira — CDB, LCI/LCA, Poupança, Tesouro Direto, CRI/CRA, Debêntures e Fundos DI",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run snapshot && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "snapshot": "vite-node scripts/snapshot-mercado.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "verificar": "npm run typecheck && npm run lint && npm run test"
+  },
+  "dependencies": {
+    "decimal.js": "^10.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@typescript-eslint/eslint-plugin": "^7.18.0",
+    "@typescript-eslint/parser": "^7.18.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "@vitest/coverage-v8": "^1.6.1",
+    "autoprefixer": "^10.5.3",
+    "eslint": "^8.57.1",
+    "fast-check": "^3.19.0",
+    "playwright": "^1.61.1",
+    "postcss": "^8.5.19",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.19",
+    "typescript": "^5.4.5",
+    "vite": "^5.4.21",
+    "vitest": "^1.6.0",
+    "zustand": "^4.5.7"
+  }
+}

@@ -1,0 +1,6 @@
+# Normaliza quebras de linha: LF no repositório, nativo no working copy.
+# Sem isto, um clone no Windows marca o repo inteiro como modificado.
+* text=auto eol=lf
+
+# A fixture do Tesouro é dado oficial: não normalizar nem tocar.
+tests/fixtures/*.csv text eol=lf

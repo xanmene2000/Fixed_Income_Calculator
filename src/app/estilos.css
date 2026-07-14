@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* 16px é o mínimo: abaixo disso o iOS dá zoom automático ao focar e desloca o layout. */
+  input,
+  select {
+    font-size: 16px;
+  }
+
+  /* Foco sempre visível. Nunca remover outline sem substituto. */
+  :focus-visible {
+    outline: 2px solid #1d4ed8;
+    outline-offset: 2px;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .campo {
+    @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-slate-900
+           placeholder:text-slate-400 focus:border-blue-600 focus:ring-0;
+    min-height: 44px; /* alvo de toque confortável */
+  }
+  .rotulo {
+    @apply mb-1 block text-sm font-medium text-slate-700;
+  }
+  .dica {
+    @apply mt-1 text-xs text-slate-500;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
